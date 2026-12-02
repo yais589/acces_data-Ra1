@@ -1,0 +1,7 @@
+.localdb/
+out/
+lib/*.jar
+*.class
+Si.md
+iniciar.sh
+parar.sh
